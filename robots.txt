@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elifnclskkn.github.io/kekik-k-l/sitemap.xml

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO -->
+  <title>Kekik &amp; Kül | Karaköy'de odun ateşinde Anadolu mutfağı</title>
+  <meta name="description" content="Karaköy'de, eski bir matbaanın zemin katında meşe közünde pişen Anadolu mutfağı. Haftalık değişen menü, Pazar sofrası ve online rezervasyon.">
+  <meta name="theme-color" content="#151311">
+  <link rel="canonical" href="https://elifnclskkn.github.io/kekik-k-l/">
+
+  <!-- Social share preview -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Kekik &amp; Kül, Karaköy">
+  <meta property="og:description" content="Meşe közünde Anadolu mutfağı. Masanızı online ayırtın.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1759382904778-6994716b1aa1?w=1200&h=630&fit=crop&q=80">
+  <meta property="og:url" content="https://elifnclskkn.github.io/kekik-k-l/">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Bodoni Moda: high-contrast editorial serif (menus, wine lists, magazines).
+       Schibsted Grotesk: quiet, newspaper-like sans for everything else. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured data for Google (Restaurant rich results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Kekik & Kül",
+    "description": "Anatolian cooking over oak embers in Karaköy, Istanbul.",
+    "servesCuisine": ["Turkish", "Anatolian"],
+    "priceRange": "₺₺₺",
+    "url": "https://elifnclskkn.github.io/kekik-k-l/",
+    "telephone": "+90-212-000-00-00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kemankeş Karamustafa Paşa Mah. (fictional)",
+      "addressLocality": "Beyoğlu",
+      "addressRegion": "İstanbul",
+      "addressCountry": "TR"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "18:00", "closes": "00:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "22:00" }
+    ],
+    "acceptsReservations": "True",
+    "menu": "https://elifnclskkn.github.io/kekik-k-l/#menu"
+  }
+  </script>
+
+  <!--
+    ANALYTICS: replace G-XXXXXXX with a real GA4 ID and uncomment.
+    Custom events are already pushed to window.dataLayer in js/main.js.
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXX');
+  </script>
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav-left" id="site-nav" aria-label="Ana menü">
+      <a href="#menu" data-i18n="navMenu">Menü</a>
+      <a href="#sunday" data-i18n="navSunday">Pazar</a>
+      <a href="#visit" data-i18n="navVisit">Ziyaret</a>
+    </nav>
+
+    <a href="#top" class="wordmark">Kekik &amp; Kül</a>
+
+    <div class="nav-right">
+      <button class="lang-switch" id="lang-switch" aria-label="Switch to English">EN</button>
+      <a href="#reserve" class="nav-book" data-track="cta_click" data-track-label="header" data-i18n="navBook">Rezervasyon</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: one strong photograph, almost no text -->
+    <section class="hero">
+      <img class="hero-img"
+           src="https://images.unsplash.com/photo-1759382904778-6994716b1aa1?w=2000&q=75&auto=format&fit=crop"
+           srcset="https://images.unsplash.com/photo-1759382904778-6994716b1aa1?w=800&q=70&auto=format&fit=crop 800w,
+                   https://images.unsplash.com/photo-1759382904778-6994716b1aa1?w=1400&q=75&auto=format&fit=crop 1400w,
+                   https://images.unsplash.com/photo-1759382904778-6994716b1aa1?w=2000&q=75&auto=format&fit=crop 2000w"
+           sizes="100vw" alt="Meşe közünün üzerinde pişen etler" fetchpriority="high">
+      <div class="hero-text">
+        <h1 data-i18n="heroTitle">Meşe közünde<br><em>Anadolu mutfağı</em></h1>
+        <p data-i18n="heroSub">Karaköy, İstanbul. Salı'dan Pazar'a.</p>
+        <a href="#reserve" class="btn btn-light" data-track="cta_click" data-track-label="hero" data-i18n="ctaReserve">Masa ayırtın</a>
+      </div>
+    </section>
+
+    <!-- INTRO: editorial, asymmetric -->
+    <section class="intro" id="story">
+      <div class="intro-text reveal">
+        <p class="lede" data-i18n="lede">Karaköy'ün arka sokaklarından birinde, eski bir matbaanın zemin katındayız. Mutfakta gaz yok. Her şey, sabah dörtte yakılan meşe odununun közünde pişiyor.</p>
+        <p data-i18n="intro1">Menüyü her hafta, o hafta gelen ürüne göre yeniden yazıyoruz. Kekiği Ayvalık'tan, tereyağını Kars'tan, unu Çorum'daki bir değirmenden alıyoruz. Yemeklerin çoğu büyükannelerimizin tariflerinden yola çıkıyor ama hiçbiri onların yaptığı gibi değil.</p>
+        <p class="signature" data-i18n="signature">Kerem Aydın, şef ve kurucu</p>
+      </div>
+      <figure class="intro-photo reveal">
+        <img src="https://images.unsplash.com/photo-1564848534637-f57f9b1eb36e?w=1000&q=75&auto=format&fit=crop"
+             alt="Odun sobasının ateşi ve üzerindeki tencere" loading="lazy" width="1000" height="1250">
+        <figcaption data-i18n="cap1">Mutfaktaki ocak, 1950'lerden kalma.</figcaption>
+      </figure>
+    </section>
+
+    <!-- MENU: looks like a printed menu card -->
+    <section class="menu" id="menu">
+      <header class="menu-head reveal">
+        <h2 data-i18n="menuTitle">Bu haftanın menüsü</h2>
+        <p class="menu-date" data-i18n="menuNote">Menü her salı değişir.</p>
+      </header>
+
+      <div class="menu-cols">
+        <div class="menu-group reveal">
+          <h3 data-i18n="gStart">Başlangıç</h3>
+          <ul>
+            <li><span class="dish" data-i18n="d1">Közlenmiş patlıcan</span><span class="price">340</span><span class="desc" data-i18n="d1d">süzme yoğurt, nar ekşisi, isli tereyağı</span></li>
+            <li><span class="dish" data-i18n="d2">Ekşi mayalı pide</span><span class="price">290</span><span class="desc" data-i18n="d2d">çökelek, kekik yağı, pul biber</span></li>
+            <li><span class="dish" data-i18n="d3">Külde pancar</span><span class="price">310</span><span class="desc" data-i18n="d3d">keçi peyniri, fındık, üzüm pekmezi</span></li>
+            <li><span class="dish" data-i18n="d4">Zeytin ve ekmek</span><span class="price">160</span><span class="desc" data-i18n="d4d">Ayvalık zeytini, sabah pişen somun</span></li>
+          </ul>
+        </div>
+        <div class="menu-group reveal">
+          <h3 data-i18n="gFire">Ateşten</h3>
+          <ul>
+            <li><span class="dish" data-i18n="d5">Kuzu incik</span><span class="price">890</span><span class="desc" data-i18n="d5d">on iki saat közde, bulgur, közlenmiş domates</span></li>
+            <li><span class="dish" data-i18n="d6">Adana</span><span class="price">620</span><span class="desc" data-i18n="d6d">elde çekilmiş kuzu, sumaklı soğan, lavaş</span></li>
+            <li><span class="dish" data-i18n="d7">Közde levrek</span><span class="price">760</span><span class="desc" data-i18n="d7d">deniz börülcesi, limon</span></li>
+            <li><span class="dish" data-i18n="d8">Fırında mantı</span><span class="price">480</span><span class="desc" data-i18n="d8d">kabak, sarımsaklı yoğurt, isli biber yağı (vejetaryen)</span></li>
+          </ul>
+        </div>
+        <div class="menu-group reveal">
+          <h3 data-i18n="gSweet">Tatlı</h3>
+          <ul>
+            <li><span class="dish" data-i18n="d9">Közde ayva</span><span class="price">260</span><span class="desc" data-i18n="d9d">kaymak, ceviz</span></li>
+            <li><span class="dish" data-i18n="d10">Künefe</span><span class="price">290</span><span class="desc" data-i18n="d10d">külde pişer, Antep fıstığı</span></li>
+          </ul>
+          <p class="menu-foot" data-i18n="menuFoot">Fiyatlar Türk lirasıdır. Alerjiniz varsa lütfen bize söyleyin.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTO STRIP: asymmetric -->
+    <section class="strip" aria-label="Fotoğraflar">
+      <figure class="s1 reveal"><img src="https://images.unsplash.com/photo-1644364935906-792b2245a2c0?w=1200&q=75&auto=format&fit=crop" alt="Adana kebap, közlenmiş sebzeler ve pilav" loading="lazy"></figure>
+      <figure class="s2 reveal"><img src="https://images.unsplash.com/photo-1682264938594-3e655fd8541d?w=900&q=75&auto=format&fit=crop" alt="Masada başlangıç tabakları" loading="lazy"></figure>
+      <figure class="s3 reveal"><img src="https://images.unsplash.com/photo-1755404215191-abc0083c4d07?w=900&q=75&auto=format&fit=crop" alt="Kâselerde yeşil ve siyah zeytin" loading="lazy"></figure>
+    </section>
+
+    <!-- SUNDAY: the campaign, told calmly -->
+    <section class="sunday" id="sunday">
+      <figure class="sunday-photo reveal">
+        <img src="https://images.unsplash.com/photo-1778694277039-5cbf0b9a1fcf?w=1600&q=75&auto=format&fit=crop" alt="Mum ışığında uzun bir masada yemek yiyen arkadaşlar" loading="lazy">
+      </figure>
+      <div class="sunday-text reveal">
+        <p class="kicker" data-i18n="sunKicker">Her pazar, 12.00–16.00</p>
+        <h2 data-i18n="sunTitle">Pazar sofrası</h2>
+        <p data-i18n="sunText">Pazar öğlenleri masaları birleştiriyoruz. Mutfak ne pişirdiyse ortaya geliyor, beş tabak, herkes paylaşıyor. Kalabalık gelin, acele etmeyin.</p>
+        <p class="sunday-price" data-i18n="sunPrice">Kişi başı 1.450 TL</p>
+        <a href="#reserve" class="text-link" data-preset="sunday" data-track="cta_click" data-track-label="sunday" data-i18n="sunCta">Pazar için yer ayırtın</a>
+      </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="reserve" id="reserve">
+      <div class="reserve-text reveal">
+        <h2 data-i18n="resTitle">Rezervasyon</h2>
+        <p data-i18n="resText">Masaları 30 gün öncesinden açıyoruz. Gelemeyecekseniz bir gün önceden haber verin, yerinizi bekleyen birine verelim.</p>
+        <p data-i18n="resGroup">Sekiz kişiden kalabalık gruplar için <a href="tel:+902120000000" data-track="phone_click">bizi arayın</a>.</p>
+      </div>
+
+      <form class="reserve-form reveal" id="reserve-form" novalidate>
+        <div class="field">
+          <label for="name" data-i18n="fName">Ad soyad</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <p class="error" data-i18n="eName">Adınızı yazar mısınız?</p>
+        </div>
+        <div class="field">
+          <label for="phone" data-i18n="fPhone">Telefon</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9 +()-]{10,}">
+          <p class="error" data-i18n="ePhone">Bu numara eksik görünüyor.</p>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="date" data-i18n="fDate">Tarih</label>
+            <input id="date" name="date" type="date" required>
+            <p class="error" data-i18n="eDate">Bugün ya da sonrası olmalı.</p>
+          </div>
+          <div class="field">
+            <label for="time" data-i18n="fTime">Saat</label>
+            <select id="time" name="time">
+              <option>18:00</option><option>19:00</option><option selected>20:00</option><option>21:00</option><option>22:00</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="guests" data-i18n="fGuests">Kişi</label>
+            <select id="guests" name="guests">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="note" data-i18n="fNote">Bilmemiz gereken bir şey var mı?</label>
+          <input id="note" name="note" type="text" data-i18n-placeholder="fNotePh" placeholder="Alerji, doğum günü, bebek sandalyesi">
+        </div>
+        <button type="submit" class="btn btn-dark" data-i18n="fSubmit">Talebi gönder</button>
+        <p class="form-hint" data-i18n="fHint">Demo formdur, gerçek rezervasyon oluşturmaz.</p>
+
+        <div class="form-success" id="form-success" hidden tabindex="-1">
+          <h3 data-i18n="okTitle">Teşekkürler.</h3>
+          <p id="success-summary"></p>
+          <a id="whatsapp-confirm" class="text-link" target="_blank" rel="noopener" data-track="whatsapp_click" data-i18n="okWhatsapp">WhatsApp'tan onaylayın</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="visit">
+    <div class="foot-grid">
+      <div>
+        <h3 data-i18n="fAddrT">Adres</h3>
+        <p data-i18n="fAddr">Kemankeş Mah., Karaköy<br>Beyoğlu, İstanbul</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Karak%C3%B6y+%C4%B0stanbul" target="_blank" rel="noopener" data-track="directions_click" data-i18n="fDir">Yol tarifi</a>
+      </div>
+      <div>
+        <h3 data-i18n="fHoursT">Saatler</h3>
+        <p data-i18n="fHours">Salı–Cumartesi 18.00–24.00<br>Pazar 12.00–22.00<br>Pazartesi kapalı</p>
+        <p class="open-status" id="open-status" aria-live="polite"></p>
+      </div>
+      <div>
+        <h3 data-i18n="fContactT">İletişim</h3>
+        <p><a href="tel:+902120000000" data-track="phone_click">+90 212 000 00 00</a><br>
+           <span>@kekikvekul</span></p>
+      </div>
+      <form class="newsletter" id="newsletter">
+        <label for="nl-email" data-i18n="nlLabel">Menü değişince haber verelim</label>
+        <div class="nl-row">
+          <input id="nl-email" type="email" placeholder="e-posta" required>
+          <button type="submit" data-i18n="nlBtn">Kaydol</button>
+        </div>
+        <p class="nl-msg" id="nl-msg" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="foot-bottom">
+      <p data-i18n="footNote">Kekik &amp; Kül kurgusal bir markadır. Elif Nazlı Çalışkan'ın portfolyo projesi.</p>
+      <p data-i18n="credits">Fotoğraflar: Unsplash</p>
+    </div>
+  </footer>
+
+  <a href="#reserve" class="mobile-cta" data-track="cta_click" data-track-label="mobile_sticky" data-i18n="ctaReserve">Masa ayırtın</a>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
